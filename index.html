@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JDMPARTS - Product Page</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            color: white;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: rgb(1, 1, 55);
+            border-bottom: 2px solid blue;
+        }
+        h1 {
+            margin: 0;
+            font-size: 36px;
+            color: white;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 20px auto;
+            justify-content: space-between;
+        }
+        .product-card {
+            background: rgb(1, 1, 55);
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(255, 255, 255, 0.1);
+            margin: 15px;
+            flex: 1 1 calc(30% - 30px);
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            transition: transform 0.2s;
+        }
+        .product-card:hover {
+            transform: scale(1.03);
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        h2 {
+            font-size: 20px;
+            margin: 10px 0;
+        }
+        p {
+            margin: 10px 0;
+            line-height: 1.5;
+        }
+        .price {
+            font-size: 22px;
+            color: white;
+            margin: 15px 0;
+        }
+        .add-to-cart {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        .add-to-cart:hover {
+            background-color: blueviolet;
+        }
+        @media (max-width: 768px) {
+            .product-card {
+                flex: 1 1 calc(45% - 30px);
+            }
+        }
+        @media (max-width: 480px) {
+            .product-card {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>JDMPARTS</h1>
+    </header>
+    <div class="container">
+        <div class="product-card">
+            <img src="http://blog.aizawa.studie.jp/20160429BL1.JPG" alt="Product 1">
+            <h2>RIMS BBS</h2>
+            <p>Product description. JDM TIRES 18" BBS MESH RG RG116 RG117 for Nissan 350z Z33 180sx 300zx Z32.</p>
+            <div class="price">Price: US $1,250.00</div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://i.ebayimg.com/images/g/YoIAAOSwhHdmBdvn/s-l1600.webp" alt="Product 2">
+            <h2>Turbo Kit</h2>
+            <p>Product description. GT35 Turbocharger Bolt-on Turbo Kit for 03-06 350Z Z33 G35 Coupe VQ35DE RED.</p>
+            <div class="price">Price: US $1,754.99</div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://www.borla.com/media/catalog/product/140958CFBA/140958CFBA-main-1-large.jpg" alt="Product 3">
+            <h2>Exhaust System</h2>
+            <p>Product description. 2003-2008 Nissan 350Z 3.5L V6 Automatic/Manual Transmission Rear Wheel Drive Coupe/Convertible.</p>
+            <div class="price">Price: US $1,999.99</div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_703751-MLM89998369962_082025-F-coilovers-nissan-350z-03-09-suspension.webp" alt="Product 4">
+            <h2>Coilovers</h2>
+            <p>Product description. Coilovers Nissan 350z 03-09 Suspension.</p>
+            <div class="price">Price: US $1,171.81</div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://pandemusa.com/cdn/shop/files/95f13604-f84c-41f6-88c9-4c1b3f426279_1200x.jpg?v=1732165149" alt="Product 5">
+            <h2>Widebody Kit</h2>
+            <p>Product description. For Nissan 350Z Z33 Resin Fiber Wide Body Kit Fender Flares for Veilsid Style - High Quality New Bumper Set.</p>
+            <div class="price">Price: US $3,895.00</div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://th.bing.com/th/id/R.f985c327fb363d1a0c073933a048942e?rik=pc9QzUWJkfZWRw&riu=http%3a%2f%2fkenrockwell.com%2fcars%2fnissan%2f350z%2fimages%2fhigh-rez%2fDSC_5986.JPG&ehk=MpWP7qukb0XYK5bHf%2bFul9RYPJdgsRyM2OkxQI64DBo%3d&risl=&pid=ImgRaw&r=0" alt="Product 6">
+            <h2>Nissan 350z Touring</h2>
+            <p>Product description. For Sale 350z with 10,900 miles.</p>
+            <div class="price">Price: US $14,000.00</div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+    </div>
+</body>
+</html>
